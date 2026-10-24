@@ -4,5 +4,5 @@
   - [Среда разработки](Developer-Environment)
 
 ### Предстоящие события
-- [События Января](Sobytiya-Yanvarya)
-- [События Февраля](Sobytiya-Fevralya)
+- [События Октября](Sobytiya‐Oktyabrya)
+- [События Ноября](Sobytiya‐Noyabrya)
